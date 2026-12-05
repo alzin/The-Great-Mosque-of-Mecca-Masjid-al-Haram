@@ -212,6 +212,12 @@ Contributions are welcome. Read the [contribution guide](CONTRIBUTING.md),
 [open an issue](https://github.com/alzin/The-Great-Mosque-of-Mecca-Masjid-al-Haram/issues),
 or submit a pull request with your improvements.
 
+## Support the project
+
+If this simulation is useful to you, you can support its development on
+[Ko-fi](https://ko-fi.com/alzin). Support is optional and buys no priority on
+issues or pull requests; starring the repository and sharing it helps too.
+
 ## License
 
 The project's original code and documentation are released under the
